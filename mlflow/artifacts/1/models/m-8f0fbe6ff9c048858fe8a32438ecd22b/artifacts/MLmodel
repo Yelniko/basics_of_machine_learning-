@@ -1,0 +1,153 @@
+artifact_path: mlflow-artifacts:/1/models/m-8f0fbe6ff9c048858fe8a32438ecd22b/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.4
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.1
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.18.1
+model_id: m-8f0fbe6ff9c048858fe8a32438ecd22b
+model_size_bytes: 644598
+model_uuid: m-8f0fbe6ff9c048858fe8a32438ecd22b
+prompts: null
+run_id: ea157ce3c45a4a2eb8ce3f115ce187ff
+signature:
+  inputs: '[{"type": "double", "name": "MagpieData minimum Number", "required": true},
+    {"type": "double", "name": "MagpieData maximum Number", "required": true}, {"type":
+    "double", "name": "MagpieData range Number", "required": true}, {"type": "double",
+    "name": "MagpieData mean Number", "required": true}, {"type": "double", "name":
+    "MagpieData avg_dev Number", "required": true}, {"type": "double", "name": "MagpieData
+    mode Number", "required": true}, {"type": "double", "name": "MagpieData minimum
+    MendeleevNumber", "required": true}, {"type": "double", "name": "MagpieData maximum
+    MendeleevNumber", "required": true}, {"type": "double", "name": "MagpieData range
+    MendeleevNumber", "required": true}, {"type": "double", "name": "MagpieData mean
+    MendeleevNumber", "required": true}, {"type": "double", "name": "MagpieData avg_dev
+    MendeleevNumber", "required": true}, {"type": "double", "name": "MagpieData mode
+    MendeleevNumber", "required": true}, {"type": "double", "name": "MagpieData minimum
+    AtomicWeight", "required": true}, {"type": "double", "name": "MagpieData maximum
+    AtomicWeight", "required": true}, {"type": "double", "name": "MagpieData range
+    AtomicWeight", "required": true}, {"type": "double", "name": "MagpieData mean
+    AtomicWeight", "required": true}, {"type": "double", "name": "MagpieData avg_dev
+    AtomicWeight", "required": true}, {"type": "double", "name": "MagpieData mode
+    AtomicWeight", "required": true}, {"type": "double", "name": "MagpieData minimum
+    MeltingT", "required": true}, {"type": "double", "name": "MagpieData maximum MeltingT",
+    "required": true}, {"type": "double", "name": "MagpieData range MeltingT", "required":
+    true}, {"type": "double", "name": "MagpieData mean MeltingT", "required": true},
+    {"type": "double", "name": "MagpieData avg_dev MeltingT", "required": true}, {"type":
+    "double", "name": "MagpieData mode MeltingT", "required": true}, {"type": "double",
+    "name": "MagpieData minimum Column", "required": true}, {"type": "double", "name":
+    "MagpieData maximum Column", "required": true}, {"type": "double", "name": "MagpieData
+    range Column", "required": true}, {"type": "double", "name": "MagpieData mean
+    Column", "required": true}, {"type": "double", "name": "MagpieData avg_dev Column",
+    "required": true}, {"type": "double", "name": "MagpieData mode Column", "required":
+    true}, {"type": "double", "name": "MagpieData minimum Row", "required": true},
+    {"type": "double", "name": "MagpieData maximum Row", "required": true}, {"type":
+    "double", "name": "MagpieData range Row", "required": true}, {"type": "double",
+    "name": "MagpieData mean Row", "required": true}, {"type": "double", "name": "MagpieData
+    avg_dev Row", "required": true}, {"type": "double", "name": "MagpieData mode Row",
+    "required": true}, {"type": "double", "name": "MagpieData minimum CovalentRadius",
+    "required": true}, {"type": "double", "name": "MagpieData maximum CovalentRadius",
+    "required": true}, {"type": "double", "name": "MagpieData range CovalentRadius",
+    "required": true}, {"type": "double", "name": "MagpieData mean CovalentRadius",
+    "required": true}, {"type": "double", "name": "MagpieData avg_dev CovalentRadius",
+    "required": true}, {"type": "double", "name": "MagpieData mode CovalentRadius",
+    "required": true}, {"type": "double", "name": "MagpieData minimum Electronegativity",
+    "required": true}, {"type": "double", "name": "MagpieData maximum Electronegativity",
+    "required": true}, {"type": "double", "name": "MagpieData range Electronegativity",
+    "required": true}, {"type": "double", "name": "MagpieData mean Electronegativity",
+    "required": true}, {"type": "double", "name": "MagpieData avg_dev Electronegativity",
+    "required": true}, {"type": "double", "name": "MagpieData mode Electronegativity",
+    "required": true}, {"type": "double", "name": "MagpieData minimum NsValence",
+    "required": true}, {"type": "double", "name": "MagpieData maximum NsValence",
+    "required": true}, {"type": "double", "name": "MagpieData range NsValence", "required":
+    true}, {"type": "double", "name": "MagpieData mean NsValence", "required": true},
+    {"type": "double", "name": "MagpieData avg_dev NsValence", "required": true},
+    {"type": "double", "name": "MagpieData mode NsValence", "required": true}, {"type":
+    "double", "name": "MagpieData minimum NpValence", "required": true}, {"type":
+    "double", "name": "MagpieData maximum NpValence", "required": true}, {"type":
+    "double", "name": "MagpieData range NpValence", "required": true}, {"type": "double",
+    "name": "MagpieData mean NpValence", "required": true}, {"type": "double", "name":
+    "MagpieData avg_dev NpValence", "required": true}, {"type": "double", "name":
+    "MagpieData mode NpValence", "required": true}, {"type": "double", "name": "MagpieData
+    minimum NdValence", "required": true}, {"type": "double", "name": "MagpieData
+    maximum NdValence", "required": true}, {"type": "double", "name": "MagpieData
+    range NdValence", "required": true}, {"type": "double", "name": "MagpieData mean
+    NdValence", "required": true}, {"type": "double", "name": "MagpieData avg_dev
+    NdValence", "required": true}, {"type": "double", "name": "MagpieData mode NdValence",
+    "required": true}, {"type": "double", "name": "MagpieData minimum NfValence",
+    "required": true}, {"type": "double", "name": "MagpieData maximum NfValence",
+    "required": true}, {"type": "double", "name": "MagpieData range NfValence", "required":
+    true}, {"type": "double", "name": "MagpieData mean NfValence", "required": true},
+    {"type": "double", "name": "MagpieData avg_dev NfValence", "required": true},
+    {"type": "double", "name": "MagpieData mode NfValence", "required": true}, {"type":
+    "double", "name": "MagpieData minimum NValence", "required": true}, {"type": "double",
+    "name": "MagpieData maximum NValence", "required": true}, {"type": "double", "name":
+    "MagpieData range NValence", "required": true}, {"type": "double", "name": "MagpieData
+    mean NValence", "required": true}, {"type": "double", "name": "MagpieData avg_dev
+    NValence", "required": true}, {"type": "double", "name": "MagpieData mode NValence",
+    "required": true}, {"type": "double", "name": "MagpieData minimum NsUnfilled",
+    "required": true}, {"type": "double", "name": "MagpieData maximum NsUnfilled",
+    "required": true}, {"type": "double", "name": "MagpieData range NsUnfilled", "required":
+    true}, {"type": "double", "name": "MagpieData mean NsUnfilled", "required": true},
+    {"type": "double", "name": "MagpieData avg_dev NsUnfilled", "required": true},
+    {"type": "double", "name": "MagpieData mode NsUnfilled", "required": true}, {"type":
+    "double", "name": "MagpieData minimum NpUnfilled", "required": true}, {"type":
+    "double", "name": "MagpieData maximum NpUnfilled", "required": true}, {"type":
+    "double", "name": "MagpieData range NpUnfilled", "required": true}, {"type": "double",
+    "name": "MagpieData mean NpUnfilled", "required": true}, {"type": "double", "name":
+    "MagpieData avg_dev NpUnfilled", "required": true}, {"type": "double", "name":
+    "MagpieData mode NpUnfilled", "required": true}, {"type": "double", "name": "MagpieData
+    minimum NdUnfilled", "required": true}, {"type": "double", "name": "MagpieData
+    maximum NdUnfilled", "required": true}, {"type": "double", "name": "MagpieData
+    range NdUnfilled", "required": true}, {"type": "double", "name": "MagpieData mean
+    NdUnfilled", "required": true}, {"type": "double", "name": "MagpieData avg_dev
+    NdUnfilled", "required": true}, {"type": "double", "name": "MagpieData mode NdUnfilled",
+    "required": true}, {"type": "double", "name": "MagpieData minimum NfUnfilled",
+    "required": true}, {"type": "double", "name": "MagpieData maximum NfUnfilled",
+    "required": true}, {"type": "double", "name": "MagpieData range NfUnfilled", "required":
+    true}, {"type": "double", "name": "MagpieData mean NfUnfilled", "required": true},
+    {"type": "double", "name": "MagpieData avg_dev NfUnfilled", "required": true},
+    {"type": "double", "name": "MagpieData mode NfUnfilled", "required": true}, {"type":
+    "double", "name": "MagpieData minimum NUnfilled", "required": true}, {"type":
+    "double", "name": "MagpieData maximum NUnfilled", "required": true}, {"type":
+    "double", "name": "MagpieData range NUnfilled", "required": true}, {"type": "double",
+    "name": "MagpieData mean NUnfilled", "required": true}, {"type": "double", "name":
+    "MagpieData avg_dev NUnfilled", "required": true}, {"type": "double", "name":
+    "MagpieData mode NUnfilled", "required": true}, {"type": "double", "name": "MagpieData
+    minimum GSvolume_pa", "required": true}, {"type": "double", "name": "MagpieData
+    maximum GSvolume_pa", "required": true}, {"type": "double", "name": "MagpieData
+    range GSvolume_pa", "required": true}, {"type": "double", "name": "MagpieData
+    mean GSvolume_pa", "required": true}, {"type": "double", "name": "MagpieData avg_dev
+    GSvolume_pa", "required": true}, {"type": "double", "name": "MagpieData mode GSvolume_pa",
+    "required": true}, {"type": "double", "name": "MagpieData minimum GSbandgap",
+    "required": true}, {"type": "double", "name": "MagpieData maximum GSbandgap",
+    "required": true}, {"type": "double", "name": "MagpieData range GSbandgap", "required":
+    true}, {"type": "double", "name": "MagpieData mean GSbandgap", "required": true},
+    {"type": "double", "name": "MagpieData avg_dev GSbandgap", "required": true},
+    {"type": "double", "name": "MagpieData mode GSbandgap", "required": true}, {"type":
+    "double", "name": "MagpieData minimum GSmagmom", "required": true}, {"type": "double",
+    "name": "MagpieData maximum GSmagmom", "required": true}, {"type": "double", "name":
+    "MagpieData range GSmagmom", "required": true}, {"type": "double", "name": "MagpieData
+    mean GSmagmom", "required": true}, {"type": "double", "name": "MagpieData avg_dev
+    GSmagmom", "required": true}, {"type": "double", "name": "MagpieData mode GSmagmom",
+    "required": true}, {"type": "double", "name": "MagpieData minimum SpaceGroupNumber",
+    "required": true}, {"type": "double", "name": "MagpieData maximum SpaceGroupNumber",
+    "required": true}, {"type": "double", "name": "MagpieData range SpaceGroupNumber",
+    "required": true}, {"type": "double", "name": "MagpieData mean SpaceGroupNumber",
+    "required": true}, {"type": "double", "name": "MagpieData avg_dev SpaceGroupNumber",
+    "required": true}, {"type": "double", "name": "MagpieData mode SpaceGroupNumber",
+    "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-09 08:57:01.327872'
